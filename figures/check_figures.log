@@ -1,0 +1,8 @@
+PASS fig1 table
+PASS fig1 interpretation
+PASS fig2 table
+PASS fig2 statistics
+PASS fig2 verdict
+PASS fig1-multiplicative-ma.tif mode=RGB compression=tiff_lzw dpi=(300.0, 300.0) size=(2400, 1618)
+PASS fig2-multiplicative-nma.tif mode=RGB compression=tiff_lzw dpi=(300.0, 300.0) size=(2400, 2698)
+FIGURE CHECKS PASS

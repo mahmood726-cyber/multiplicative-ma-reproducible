@@ -84,6 +84,13 @@ v24.22.0; 531.5 s) printed original 5253/5419 (matches expected), fixed 5419/541
 `verify_archive.py` printed ARCHIVE PASS (`results/fresh-validate-f48fa26.log`; library paths replaced by tokens).
 The same machine was used for the archive build; a second-machine run has not been done.
 
+Figure records (`figures/`): `capture.js` drove headless Microsoft Edge 155.0.4283.62 over the DevTools protocol on the
+`app/fixed` pages (file URLs, light colour scheme, device scale factor 3, only `#hub-back` hidden), entering
+`metadat::dat.assink2016` (Figure 1) and `netmeta::Senn2013::two-arm` with reference `plac` (Figure 2) exactly as in
+`data/corpus.json`; `capture-log.json` holds the text Edge rendered. `check_and_tiff.py` requires that text to equal the
+validated Node capture cell for cell (5/5 checks, `check_figures.log`; a planted cell change fails, `check_figures-plant.log`),
+then the only post-processing: resize to 2400 px wide and save RGB LZW TIFF at 300 dpi (verified on re-open).
+
 ## Limits
 - Pages were run in Node.js (VM, minimal simulated document, the page's own scripts in document order and its own click
   handlers); no browser engine was used for the counts. Layout, accessibility and other browsers are untested here; figures were

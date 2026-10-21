@@ -1,0 +1,6 @@
+FAIL fig1 table
+PASS fig1 interpretation
+PASS fig2 table
+PASS fig2 statistics
+PASS fig2 verdict
+FIGURE CHECKS FAIL (planted)

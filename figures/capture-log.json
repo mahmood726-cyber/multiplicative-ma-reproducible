@@ -1,0 +1,95 @@
+{
+ "edge": "Edg/155.0.4283.62",
+ "captured": "2026-10-21T22:54:29.248Z",
+ "figures": {
+  "fig1": {
+   "rows": [
+    [
+     "Fixed-effect (IV)",
+     "0.293 (0.264, 0.322)",
+     "0.0148",
+     "—"
+    ],
+    [
+     "Random-effects (PM, additive)",
+     "0.566 (0.429, 0.702)",
+     "0.0696",
+     "τ² = 0.4154, I² = 95%"
+    ],
+    [
+     "Multiplicative (UWLS)",
+     "0.293 (0.209, 0.376)",
+     "0.0422",
+     "φ = 8.176 (Q/99)"
+    ]
+   ],
+   "interp": "Multiplicative (UWLS) is highlighted as the primary estimate. φ = 8.18 > 1: the data are over-dispersed relative to a common effect (heterogeneity and/or small-study effects), so UWLS widens the CI beyond fixed-effect."
+  },
+  "fig2": {
+   "rows": [
+    [
+     "plac (reference)",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "metf",
+     "-1.114 (-1.430, -0.797)",
+     "0.1492",
+     "0.0606"
+    ],
+    [
+     "rosi",
+     "-1.201 (-1.450, -0.953)",
+     "0.1173",
+     "0.0477"
+    ],
+    [
+     "piog",
+     "-1.066 (-1.463, -0.669)",
+     "0.1874",
+     "0.0762"
+    ],
+    [
+     "sulf",
+     "-0.436 (-0.915, 0.043)",
+     "0.2259",
+     "0.0918"
+    ],
+    [
+     "acar",
+     "-0.817 (-1.408, -0.226)",
+     "0.2789",
+     "0.1133"
+    ],
+    [
+     "sita",
+     "-0.570 (-1.243, 0.103)",
+     "0.3176",
+     "0.1291"
+    ],
+    [
+     "vild",
+     "-0.700 (-1.364, -0.036)",
+     "0.3132",
+     "0.1273"
+    ],
+    [
+     "migl",
+     "-0.944 (-1.606, -0.282)",
+     "0.3122",
+     "0.1269"
+    ],
+    [
+     "benf",
+     "-0.905 (-1.568, -0.242)",
+     "0.3127",
+     "0.1271"
+    ]
+   ],
+   "stats": "Q = 96.840 on 16 dfφ = 6.052I² = 83%contrasts n = 25, basic params p = 9",
+   "verdict": "Comparable (|ΔAIC| = 0.17 < 2): report both. τ² = 0.1111.  AICmult = 33.39, AICadd = 33.56. φ ≥ 1 → over-dispersed (CIs widened vs fixed-effect)."
+  }
+ }
+}
