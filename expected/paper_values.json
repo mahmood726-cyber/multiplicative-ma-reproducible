@@ -1,0 +1,12 @@
+{
+  "original": {
+    "passed": 5253,
+    "total": 5419,
+    "skipped": 4
+  },
+  "fixed": {
+    "passed": 5419,
+    "total": 5419,
+    "skipped": 4
+  }
+}

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite this validation archive."
+title: "UWLS and multiplicative-heterogeneity meta-analysis in the browser: validation against the R packages metafor and netmeta"
+type: software
+authors:
+  - family-names: Ahmad
+    given-names: Mahmood
+    orcid: "https://orcid.org/0000-0001-9107-3704"
+version: 1.0.0
+license: MIT
+references:
+  - type: software
+    title: allmeta
+    authors:
+      - family-names: Ahmad
+        given-names: Mahmood
+    url: https://github.com/mahmood726-cyber/allmeta
+    notes: "isDerivedFrom; multiplicative-ma and multiplicative-nma at main commit 31e48df21ba12b1d69618417387714e5d897811b and branch f1000/p29-multiplicative-ma commit 134966bbe1bf03cb255612b9838039ed92a6f571; corrections not yet merged at archive build time"
+  - type: software
+    title: allmeta
+    authors:
+      - family-names: Ahmad
+        given-names: Mahmood
+    version: "<ALLMETA_RELEASE>"
+    url: "<ALLMETA_RELEASE>"
+    notes: "isDerivedFrom; the next allmeta release (pending); DOI <ALLMETA_RELEASE_DOI>"

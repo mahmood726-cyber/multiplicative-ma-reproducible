@@ -1,0 +1,166 @@
+pairwise accepted rows (exact) :: probe::junk
+UWLS mu :: probe::junk app=0.31974063400576375 R=0.26393442622950808 rel=0.0558
+UWLS se :: probe::junk app=0.075090573916600331 R=0.1967213114754098 rel=0.122
+UWLS seFE :: probe::junk app=0.11387844270016852 R=0.19205531989934393 rel=0.0782
+UWLS phi :: probe::junk app=0.43479827089337175 R=1.0491803278688525 rel=0.586
+UWLS Q :: probe::junk app=1.3043948126801153 R=1.0491803278688525 rel=0.243
+UWLS ciLo :: probe::junk app=0.080768914483249826 R=-2.2356468333458412 rel=1.04
+UWLS ciHi :: probe::junk app=0.55871235352827764 R=2.7635156858048573 rel=0.798
+UWLS tCrit :: probe::junk app=3.1824463052836549 R=12.706204736174694 rel=0.75
+UWLS k (exact) :: probe::junk
+UWLS df (exact) :: probe::junk
+FE mu :: probe::junk app=0.31974063400576375 R=0.26393442622950808 rel=0.0558
+FE se :: probe::junk app=0.11387844270016852 R=0.19205531989934393 rel=0.0782
+FE ciLo :: probe::junk app=0.096542987517981238 R=-0.11248708381252476 rel=0.209
+FE ciHi :: probe::junk app=0.54293828049354631 R=0.64035593627154097 rel=0.0974
+PM tau2 :: probe::junk app=0 R=0.0037500000000000051 rel=0.00375
+PM mu :: probe::junk app=0.31974063400576375 R=0.26562500000000006 rel=0.0541
+PM se :: probe::junk app=0.11387844270016852 R=0.19702375332685146 rel=0.0831
+PM ciLo :: probe::junk app=0.096542987517981238 R=-0.12053446061953244 rel=0.217
+PM ciHi :: probe::junk app=0.54293828049354631 R=0.65178446061953255 rel=0.109
+PM I2 (0-1 scale) :: probe::junk app=0 R=0.046875000000000083 rel=0.0469
+display FE estimate :: probe::junk page="0.320 (0.097, 0.543)" expected tokens=0.264|-0.112|0.640 template="# (#, #)"
+display FE SE :: probe::junk page="0.1139" expected tokens=0.1921 template="#"
+display PM estimate :: probe::junk page="0.320 (0.097, 0.543)" expected tokens=0.266|-0.121|0.652 template="# (#, #)"
+display PM SE :: probe::junk page="0.1139" expected tokens=0.1970 template="#"
+display UWLS estimate :: probe::junk page="0.320 (0.081, 0.559)" expected tokens=0.264|-2.236|2.764 template="# (#, #)"
+display UWLS SE :: probe::junk page="0.0751" expected tokens=0.1967 template="#"
+display UWLS phi :: probe::junk page="φ = 0.435 (Q/3)" expected tokens=1.049|1 template="φ = # (Q/#)"
+display interpretation :: probe::junk page="Multiplicative (UWLS) is highlighted as the primary estimate. φ = 0.43 < 1: less variation than a common-effect model expects; UWLS narrows the CI (some implementations floor φ at 1 — here it follows lm exactly, unfloored)." expected tokens=1.05|1 template="Multiplicative (UWLS) is highlighted as the primary estimate. φ = # > #: the data are over-dispersed relative to a common effect (heterogeneity and/or small-study effects), so UWLS widens the CI beyond fixed-effect."
+pairwise refusal (no engine call, message) :: probe::junk-refuse got "Fixed-effect (IV)0.431 (0.105, 0.757)0.1664—Random-effects (PM, additive)0.431 (0.105, 0.757)0.1664τ² = 0.0000, I² = 0%Multiplicative (UWLS)0.431 (-0.156, 1.017)0.0462φ = 0.077 (Q/1)" calls=3
+network refusal: multiarm :: netmeta::Baker2009::multi-arm got "Placebo (reference)———Fluticasone-0.136 (-0.225, -0.048)0.04420.0393Salmeterol-0.174 (-0.251, -0.097)0.03840.0341Tiotrop" calls=1
+network refusal: multiarm (stats/verdict cleared) :: netmeta::Baker2009::multi-arm
+network refusal: multiarm :: netmeta::Dogliotti2014::multi-arm got "Aspirin (reference)———VKAs-0.646 (-0.823, -0.470)0.08480.0819Placebo/Control0.257 (0.037, 0.478)0.10560.1020Aspirin+Clop" calls=1
+network refusal: multiarm (stats/verdict cleared) :: netmeta::Dogliotti2014::multi-arm
+network refusal: multiarm :: netmeta::Dong2013::multi-arm got "Placebo (reference)———TIO-SMI0.408 (0.071, 0.746)0.16890.1873TIO-HH-0.092 (-0.209, 0.025)0.05860.0650LABA-0.096 (-0.208," calls=1
+network refusal: multiarm (stats/verdict cleared) :: netmeta::Dong2013::multi-arm
+network refusal: multiarm :: netmeta::Franchini2012::multi-arm got "Ropinirole (reference)———Placebo0.514 (-0.319, 1.347)0.32390.4555Pramipexole-1.345 (-2.262, -0.427)0.35710.5021Bromocrip" calls=1
+network refusal: multiarm (stats/verdict cleared) :: netmeta::Franchini2012::multi-arm
+network refusal: multiarm :: netmeta::Gurusamy2011::multi-arm got "Aprotonin (reference)———Control/Placebo0.930 (0.128, 1.733)0.34800.5030Tranexamic acid0.781 (-0.214, 1.776)0.43140.6236E" calls=1
+network refusal: multiarm (stats/verdict cleared) :: netmeta::Gurusamy2011::multi-arm
+network refusal: multiarm :: netmeta::Linde2015::multi-arm got "SNRI (reference)———TCA-0.048 (-0.337, 0.240)0.14450.1241Placebo-0.540 (-0.842, -0.237)0.15160.1302SSRI-0.046 (-0.318, 0." calls=1
+network refusal: multiarm (stats/verdict cleared) :: netmeta::Linde2015::multi-arm
+network refusal: multiarm :: netmeta::Linde2016::multi-arm got "Placebo (reference)———SNRI0.683 (0.470, 0.896)0.10740.0999TCA0.520 (0.367, 0.674)0.07720.0719UC0.118 (-0.235, 0.472)0.17" calls=1
+network refusal: multiarm (stats/verdict cleared) :: netmeta::Linde2016::multi-arm
+network refusal: multiarm :: netmeta::Senn2013::multi-arm got "plac (reference)———metf-1.115 (-1.396, -0.834)0.13430.0594acar-0.835 (-1.336, -0.333)0.23960.1060rosi-1.202 (-1.428, -0." calls=1
+network refusal: multiarm (stats/verdict cleared) :: netmeta::Senn2013::multi-arm
+network refusal: multiarm :: netmeta::Stowe2010::multi-arm got "Placebo (reference)———Dopamine Agonist-1.554 (-1.947, -1.160)0.19210.1462COMTI-0.845 (-1.111, -0.579)0.12990.0988MAOBI-0" calls=1
+network refusal: multiarm (stats/verdict cleared) :: netmeta::Stowe2010::multi-arm
+network refusal: multiarm :: netmeta::Woods2010::multi-arm got "Placebo (reference)———Salmeterol-0.871 (-1.262, -0.480)0.15210.4506Fluticasone-0.597 (-1.013, -0.180)0.16190.4797SFC-1.2" calls=1
+network refusal: multiarm (stats/verdict cleared) :: netmeta::Woods2010::multi-arm
+network refusal: multiarm :: netmeta::dietaryfat::multi-arm got "2 (reference)———10.007 (-0.122, 0.136)0.05800.053830.050 (-1.433, 1.533)0.66560.6174" calls=1
+network refusal: multiarm (stats/verdict cleared) :: netmeta::dietaryfat::multi-arm
+network refusal: multiarm :: netmeta::parkinson::multi-arm got "3 (reference)———10.514 (-0.319, 1.347)0.32390.45552-1.345 (-2.262, -0.427)0.35710.50214-0.056 (-0.640, 0.529)0.22760.320" calls=1
+network refusal: multiarm (stats/verdict cleared) :: netmeta::parkinson::multi-arm
+network refusal: multiarm :: netmeta::smokingcessation::multi-arm got "A (reference)———C0.649 (0.304, 0.994)0.16770.0585D0.640 (-0.368, 1.648)0.48930.1707B0.210 (-0.513, 0.934)0.35120.1225" calls=1
+network refusal: multiarm (stats/verdict cleared) :: netmeta::smokingcessation::multi-arm
+NMA logLik additive [R re-computation] :: probe::df0-single::ref=A
+NMA logLik multiplicative [R re-computation] :: probe::df0-single::ref=A
+NMA AIC additive [R re-computation] :: probe::df0-single::ref=A
+NMA AIC multiplicative [R re-computation] :: probe::df0-single::ref=A
+NMA AIC verdict (exact) [R re-computation] :: probe::df0-single::ref=A
+display NMA verdict (df = 0, exact) :: probe::df0-single::ref=A page="Comparable (|ΔAIC| = NaN < 2): report both. τ² = 0.0000.  AICmult = NaN, AICadd = 2.62. φ ≥ 1 → over-dispersed (CIs widened vs fixed-effect)."
+NMA logLik additive [R re-computation] :: probe::df0-single::ref=B
+NMA logLik multiplicative [R re-computation] :: probe::df0-single::ref=B
+NMA AIC additive [R re-computation] :: probe::df0-single::ref=B
+NMA AIC multiplicative [R re-computation] :: probe::df0-single::ref=B
+NMA AIC verdict (exact) [R re-computation] :: probe::df0-single::ref=B
+display NMA verdict (df = 0, exact) :: probe::df0-single::ref=B page="Comparable (|ΔAIC| = NaN < 2): report both. τ² = 0.0000.  AICmult = NaN, AICadd = 2.62. φ ≥ 1 → over-dispersed (CIs widened vs fixed-effect)."
+NMA logLik additive [R re-computation] :: probe::df0-tree::ref=A
+NMA logLik multiplicative [R re-computation] :: probe::df0-tree::ref=A
+NMA AIC additive [R re-computation] :: probe::df0-tree::ref=A
+NMA AIC multiplicative [R re-computation] :: probe::df0-tree::ref=A
+NMA AIC verdict (exact) [R re-computation] :: probe::df0-tree::ref=A
+display NMA verdict (df = 0, exact) :: probe::df0-tree::ref=A page="Comparable (|ΔAIC| = NaN < 2): report both. τ² = 0.0000.  AICmult = NaN, AICadd = 3.68. φ ≥ 1 → over-dispersed (CIs widened vs fixed-effect)."
+NMA logLik additive [R re-computation] :: probe::df0-tree::ref=B
+NMA logLik multiplicative [R re-computation] :: probe::df0-tree::ref=B
+NMA AIC additive [R re-computation] :: probe::df0-tree::ref=B
+NMA AIC multiplicative [R re-computation] :: probe::df0-tree::ref=B
+NMA AIC verdict (exact) [R re-computation] :: probe::df0-tree::ref=B
+display NMA verdict (df = 0, exact) :: probe::df0-tree::ref=B page="Multiplicative preferred (ΔAIC = 139.60 ≥ 2 in its favour).  AICmult = -135.91, AICadd = 3.68. φ ≥ 1 → over-dispersed (CIs widened vs fixed-effect)."
+NMA logLik additive [R re-computation] :: probe::df0-tree::ref=C
+NMA logLik multiplicative [R re-computation] :: probe::df0-tree::ref=C
+NMA AIC additive [R re-computation] :: probe::df0-tree::ref=C
+NMA AIC multiplicative [R re-computation] :: probe::df0-tree::ref=C
+NMA AIC verdict (exact) [R re-computation] :: probe::df0-tree::ref=C
+display NMA verdict (df = 0, exact) :: probe::df0-tree::ref=C page="Multiplicative preferred (ΔAIC = 143.56 ≥ 2 in its favour).  AICmult = -139.88, AICadd = 3.68. φ ≥ 1 → over-dispersed (CIs widened vs fixed-effect)."
+network refusal: multiarm :: probe::multi-arm got "A (reference)———B0.526 (0.393, 0.660)0.03100.1531C0.811 (0.634, 0.987)0.04100.2020" calls=1
+network refusal: multiarm (stats/verdict cleared) :: probe::multi-arm
+network accepted contrasts (exact) :: probe::junk::ref=A
+NMA estimate :: probe::junk::ref=A B app=0.51993562795585913 R=0.53273542600896939 rel=0.0128
+NMA seFE :: probe::junk::ref=A B app=0.13071411444919603 R=0.17615728805396957 rel=0.0454
+NMA se :: probe::junk::ref=A B app=0.054700961148215238 R=0.12511934016415896 rel=0.0704
+NMA ciLo :: probe::junk::ref=A B app=0.34585275625425682 R=-1.0570565265719198 rel=1.33
+NMA ciHi :: probe::junk::ref=A B app=0.69401849965746143 R=2.1225273785898588 rel=0.673
+NMA estimate :: probe::junk::ref=A C app=0.78464595375722546 R=0.78139013452914829 rel=0.00326
+NMA seFE :: probe::junk::ref=A C app=0.14784091590687934 R=0.18780058119176352 rel=0.04
+NMA se :: probe::junk::ref=A C app=0.061868148143113574 R=0.13338922880079793 rel=0.0715
+NMA ciLo :: probe::junk::ref=A C app=0.58775389428443181 R=-0.91348071621424021 rel=1.5
+NMA ciHi :: probe::junk::ref=A C app=0.9815380132300191 R=2.4762609852725368 rel=0.604
+NMA Q :: probe::junk::ref=A app=0.52537112454019985 R=0.50448430493273577 rel=0.0209
+NMA phi :: probe::junk::ref=A app=0.17512370818006662 R=0.50448430493273577 rel=0.329
+NMA tCrit :: probe::junk::ref=A app=3.1824463052836549 R=12.706204736174694 rel=0.75
+NMA df (exact) :: probe::junk::ref=A
+NMA n (exact) :: probe::junk::ref=A
+NMA logLik additive [R re-computation] :: probe::junk::ref=A app=2.4658924946503396 R=1.3184806973094256 rel=0.87
+NMA logLik multiplicative [R re-computation] :: probe::junk::ref=A app=5.8612987436138981 R=2.7449691075014218 rel=1.14
+NMA AIC additive [R re-computation] :: probe::junk::ref=A app=1.0682150106993209 R=3.3630386053811487 rel=0.682
+NMA AIC multiplicative [R re-computation] :: probe::junk::ref=A app=-5.7225974872277963 R=0.51006178499715649 rel=6.23
+display NMA effect (CI) :: probe::junk::ref=A B page="0.520 (0.346, 0.694)" expected tokens=0.533|-1.057|2.123 template="# (#, #)"
+display NMA SE (mult., fixed) :: probe::junk::ref=A B page="0.0547 0.1307" expected tokens=0.1251|0.1762 template="# #"
+display NMA effect (CI) :: probe::junk::ref=A C page="0.785 (0.588, 0.982)" expected tokens=0.781|-0.913|2.476 template="# (#, #)"
+display NMA SE (mult., fixed) :: probe::junk::ref=A C page="0.0619 0.1478" expected tokens=0.1334|0.1878 template="# #"
+display NMA statistics line :: probe::junk::ref=A page="Q = 0.525 on 3 dfφ = 0.175I² = 0%contrasts n = 5, basic params p = 2" expected tokens=0.504|1|0.504|0|3|2 template="Q = # on # dfφ = #I² = #%contrasts n = #, basic params p = #"
+display NMA verdict :: probe::junk::ref=A page="Multiplicative preferred (ΔAIC = 6.79 ≥ 2 in its favour).  AICmult = -5.72, AICadd = 1.07. φ < 1 → under-dispersed (CIs narrowed; φ is unfloored, following lm/UWLS)." expected tokens=2.85|2|0.51|3.36|1 template="Multiplicative preferred (ΔAIC = # ≥ # in its favour).  AICmult = #, AICadd = #. φ < # → under-dispersed (CIs narrowed; φ is unfloored, following lm/UWLS)."
+network accepted contrasts (exact) :: probe::junk::ref=B
+NMA estimate :: probe::junk::ref=B A app=-0.51993562795585913 R=-0.53273542600896939 rel=0.0128
+NMA seFE :: probe::junk::ref=B A app=0.13071411444919603 R=0.17615728805396957 rel=0.0454
+NMA se :: probe::junk::ref=B A app=0.054700961148215238 R=0.12511934016415896 rel=0.0704
+NMA ciLo :: probe::junk::ref=B A app=-0.69401849965746143 R=-2.1225273785898588 rel=0.673
+NMA ciHi :: probe::junk::ref=B A app=-0.34585275625425682 R=1.0570565265719198 rel=1.33
+NMA estimate :: probe::junk::ref=B C app=0.26471032580136622 R=0.2486547085201789 rel=0.0161
+NMA seFE :: probe::junk::ref=B C app=0.17605436448384282 R=0.21117862712891614 rel=0.0351
+NMA se :: probe::junk::ref=B C app=0.073674851351629558 R=0.14999396718146477 rel=0.0763
+NMA ciLo :: probe::junk::ref=B C app=0.03024406732505025 R=-1.6571993476785802 rel=1.02
+NMA ciHi :: probe::junk::ref=B C app=0.49917658427768219 R=2.1545087647189378 rel=0.768
+NMA Q :: probe::junk::ref=B app=0.52537112454019985 R=0.50448430493273577 rel=0.0209
+NMA phi :: probe::junk::ref=B app=0.17512370818006662 R=0.50448430493273577 rel=0.329
+NMA tCrit :: probe::junk::ref=B app=3.1824463052836549 R=12.706204736174694 rel=0.75
+NMA df (exact) :: probe::junk::ref=B
+NMA n (exact) :: probe::junk::ref=B
+NMA logLik additive [R re-computation] :: probe::junk::ref=B app=2.4658924946503396 R=1.3184806973094263 rel=0.87
+NMA logLik multiplicative [R re-computation] :: probe::junk::ref=B app=5.8612987436138981 R=2.7449691075014258 rel=1.14
+NMA AIC additive [R re-computation] :: probe::junk::ref=B app=1.0682150106993209 R=3.3630386053811474 rel=0.682
+NMA AIC multiplicative [R re-computation] :: probe::junk::ref=B app=-5.7225974872277963 R=0.51006178499714849 rel=6.23
+display NMA effect (CI) :: probe::junk::ref=B A page="-0.520 (-0.694, -0.346)" expected tokens=-0.533|-2.123|1.057 template="# (#, #)"
+display NMA SE (mult., fixed) :: probe::junk::ref=B A page="0.0547 0.1307" expected tokens=0.1251|0.1762 template="# #"
+display NMA effect (CI) :: probe::junk::ref=B C page="0.265 (0.030, 0.499)" expected tokens=0.249|-1.657|2.155 template="# (#, #)"
+display NMA SE (mult., fixed) :: probe::junk::ref=B C page="0.0737 0.1761" expected tokens=0.1500|0.2112 template="# #"
+display NMA statistics line :: probe::junk::ref=B page="Q = 0.525 on 3 dfφ = 0.175I² = 0%contrasts n = 5, basic params p = 2" expected tokens=0.504|1|0.504|0|3|2 template="Q = # on # dfφ = #I² = #%contrasts n = #, basic params p = #"
+display NMA verdict :: probe::junk::ref=B page="Multiplicative preferred (ΔAIC = 6.79 ≥ 2 in its favour).  AICmult = -5.72, AICadd = 1.07. φ < 1 → under-dispersed (CIs narrowed; φ is unfloored, following lm/UWLS)." expected tokens=2.85|2|0.51|3.36|1 template="Multiplicative preferred (ΔAIC = # ≥ # in its favour).  AICmult = #, AICadd = #. φ < # → under-dispersed (CIs narrowed; φ is unfloored, following lm/UWLS)."
+network accepted contrasts (exact) :: probe::junk::ref=C
+NMA estimate :: probe::junk::ref=C A app=-0.78464595375722523 R=-0.78139013452914829 rel=0.00326
+NMA seFE :: probe::junk::ref=C A app=0.14784091590687931 R=0.18780058119176321 rel=0.04
+NMA se :: probe::junk::ref=C A app=0.061868148143113567 R=0.1333892288007977 rel=0.0715
+NMA ciLo :: probe::junk::ref=C A app=-0.98153801323001888 R=-2.4762609852725337 rel=0.604
+NMA ciHi :: probe::junk::ref=C A app=-0.58775389428443159 R=0.91348071621423732 rel=1.5
+NMA estimate :: probe::junk::ref=C B app=-0.26471032580136622 R=-0.2486547085201789 rel=0.0161
+NMA seFE :: probe::junk::ref=C B app=0.17605436448384279 R=0.21117862712891614 rel=0.0351
+NMA se :: probe::junk::ref=C B app=0.073674851351629544 R=0.14999396718146477 rel=0.0763
+NMA ciLo :: probe::junk::ref=C B app=-0.49917658427768219 R=-2.1545087647189378 rel=0.768
+NMA ciHi :: probe::junk::ref=C B app=-0.030244067325050278 R=1.6571993476785802 rel=1.02
+NMA Q :: probe::junk::ref=C app=0.52537112454019985 R=0.50448430493273577 rel=0.0209
+NMA phi :: probe::junk::ref=C app=0.17512370818006662 R=0.50448430493273577 rel=0.329
+NMA tCrit :: probe::junk::ref=C app=3.1824463052836549 R=12.706204736174694 rel=0.75
+NMA df (exact) :: probe::junk::ref=C
+NMA n (exact) :: probe::junk::ref=C
+NMA logLik additive [R re-computation] :: probe::junk::ref=C app=2.4658924946503391 R=1.3184806973094263 rel=0.87
+NMA logLik multiplicative [R re-computation] :: probe::junk::ref=C app=5.8612987436138981 R=2.7449691075014258 rel=1.14
+NMA AIC additive [R re-computation] :: probe::junk::ref=C app=1.0682150106993218 R=3.3630386053811474 rel=0.682
+NMA AIC multiplicative [R re-computation] :: probe::junk::ref=C app=-5.7225974872277963 R=0.51006178499714849 rel=6.23
+display NMA effect (CI) :: probe::junk::ref=C A page="-0.785 (-0.982, -0.588)" expected tokens=-0.781|-2.476|0.913 template="# (#, #)"
+display NMA SE (mult., fixed) :: probe::junk::ref=C A page="0.0619 0.1478" expected tokens=0.1334|0.1878 template="# #"
+display NMA effect (CI) :: probe::junk::ref=C B page="-0.265 (-0.499, -0.030)" expected tokens=-0.249|-2.155|1.657 template="# (#, #)"
+display NMA SE (mult., fixed) :: probe::junk::ref=C B page="0.0737 0.1761" expected tokens=0.1500|0.2112 template="# #"
+display NMA statistics line :: probe::junk::ref=C page="Q = 0.525 on 3 dfφ = 0.175I² = 0%contrasts n = 5, basic params p = 2" expected tokens=0.504|1|0.504|0|3|2 template="Q = # on # dfφ = #I² = #%contrasts n = #, basic params p = #"
+display NMA verdict :: probe::junk::ref=C page="Multiplicative preferred (ΔAIC = 6.79 ≥ 2 in its favour).  AICmult = -5.72, AICadd = 1.07. φ < 1 → under-dispersed (CIs narrowed; φ is unfloored, following lm/UWLS)." expected tokens=2.85|2|0.51|3.36|1 template="Multiplicative preferred (ΔAIC = # ≥ # in its favour).  AICmult = #, AICadd = #. φ < # → under-dispersed (CIs narrowed; φ is unfloored, following lm/UWLS)."

@@ -1,0 +1,13 @@
+{
+  "title": "UWLS and multiplicative-heterogeneity meta-analysis in the browser: validation against the R packages metafor and netmeta",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "creators": [{"name": "Ahmad, Mahmood", "orcid": "0000-0001-9107-3704", "affiliation": "Tahir Heart Institute, Rabwah, Pakistan"}],
+  "description": "Validation archive for the allmeta multiplicative-ma (UWLS) and multiplicative-nma (two-arm network) pages against metafor 5.2.1 and netmeta 3.7.0 on R 4.6.0: pre-registered protocol, complete metadat/netmeta corpus, page snapshots, Node harness, R reference, comparisons (original page 5253/5419, fixed page 5419/5419) and the one-command Rscript validate.R.",
+  "keywords": ["meta-analysis", "unrestricted weighted least squares", "multiplicative heterogeneity", "network meta-analysis", "metafor", "netmeta", "software validation"],
+  "related_identifiers": [
+    {"relation": "isDerivedFrom", "identifier": "https://github.com/mahmood726-cyber/allmeta", "scheme": "url"},
+    {"relation": "isDerivedFrom", "identifier": "<ALLMETA_RELEASE_DOI>", "scheme": "doi", "resource_type": "software", "notes": "allmeta release <ALLMETA_RELEASE>"}
+  ]
+}

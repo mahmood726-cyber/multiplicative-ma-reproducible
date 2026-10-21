@@ -1,0 +1,60 @@
+{
+ "original": {
+  "commit": "31e48df21ba12b1d69618417387714e5d897811b",
+  "branch": "main",
+  "repository": "https://github.com/mahmood726-cyber/allmeta",
+  "files": {
+   "multiplicative-ma/index.html": "884458383c08cc0b4fb38d51b92efbdb5f42a3ee82bbe2fa562c6855fe17d29b",
+   "multiplicative-nma/index.html": "f9d5f50f0312317fd84fdbc1da574ecdde951afc303f15c4f92e35fb1756a480",
+   "shared/build-info.js": "232a5a903b1fcc451fede886d11688a80c0dce736d60a3613cc8ef5d41c94668",
+   "shared/ma-core.js": "ec80f783258b3d49eaa6cabdd19bb794ddeead3db891602f694861188a303058",
+   "shared/uwls.js": "7c63ec59385fe1214e1c0b01c14ef90273c8781dceed38a52b4ceb5cccc5e75e",
+   "shared/multiplicative-nma.js": "891b8a66df8db7c7253b013e0b2d8d9c892b0d3e884361fea19b33f25af433fa",
+   "shared/forced-colors.css": "a26b396b0b5b683ea06fca129855e3aba34805348e2d8d4e811ef74b44f5e96e",
+   "hub/app-style.css": "905dba05ebb123f3c3baec8b5691830b48eb9c9092648f5cba71be0efc6a12a6",
+   "hub/shared/a11y-landmarks.js": "f7a89f3c72dd80f666d16d52592a7e60f45fba62efc9dfeb4c2faf7fb0e8b5a2",
+   "LICENSE": "9ef93bba7449dd90d4d56d657049842fc7ff0b073fb669b79daf267d68c1c8c6"
+  },
+  "git_blob": {
+   "LICENSE": "79542999a30ac4e2e976d671f579635aa1172bbd",
+   "hub/app-style.css": "24574bf090eaa4ec0ab3c24aa965069f1ca7d4ea",
+   "hub/shared/a11y-landmarks.js": "293c9ad23a84810b4831da3cc2834899c75af9e8",
+   "multiplicative-ma/index.html": "2fe251a77b658e687e847ddcb613ce753059bc1f",
+   "multiplicative-nma/index.html": "f4e44b98b760a7e219e323369badbf12751a3443",
+   "shared/build-info.js": "ba55c2cace553c364f22ceb13b30c41fbda826e5",
+   "shared/forced-colors.css": "abbfcf01b6b7c4fd2e2f550d8b034a0b97c71466",
+   "shared/ma-core.js": "ac4d0ce6d106a5bdfaf88ced42b961f123a19488",
+   "shared/multiplicative-nma.js": "a34eda4c1339777d395cf67c66eaa50c4565dbce",
+   "shared/uwls.js": "6f831322497008974cd26087101e9f56c119cd0d"
+  }
+ },
+ "fixed": {
+  "commit": "134966bbe1bf03cb255612b9838039ed92a6f571",
+  "branch": "f1000/p29-multiplicative-ma",
+  "repository": "https://github.com/mahmood726-cyber/allmeta",
+  "files": {
+   "multiplicative-ma/index.html": "8d028752527f4e9275dacf1a537468a22ca000adef56e97f9a9e403da844f9d3",
+   "multiplicative-nma/index.html": "28cb9e7987c1ed06464ce7b043d99e1db312ddc305f7eb1ea398fa257a947712",
+   "shared/build-info.js": "232a5a903b1fcc451fede886d11688a80c0dce736d60a3613cc8ef5d41c94668",
+   "shared/ma-core.js": "ec80f783258b3d49eaa6cabdd19bb794ddeead3db891602f694861188a303058",
+   "shared/uwls.js": "7c63ec59385fe1214e1c0b01c14ef90273c8781dceed38a52b4ceb5cccc5e75e",
+   "shared/multiplicative-nma.js": "a87a9fcdba2d1ddc83377ca41137fc382bbce85339438d78510869cc237b224f",
+   "shared/forced-colors.css": "a26b396b0b5b683ea06fca129855e3aba34805348e2d8d4e811ef74b44f5e96e",
+   "hub/app-style.css": "905dba05ebb123f3c3baec8b5691830b48eb9c9092648f5cba71be0efc6a12a6",
+   "hub/shared/a11y-landmarks.js": "f7a89f3c72dd80f666d16d52592a7e60f45fba62efc9dfeb4c2faf7fb0e8b5a2",
+   "LICENSE": "9ef93bba7449dd90d4d56d657049842fc7ff0b073fb669b79daf267d68c1c8c6"
+  },
+  "git_blob": {
+   "LICENSE": "79542999a30ac4e2e976d671f579635aa1172bbd",
+   "hub/app-style.css": "24574bf090eaa4ec0ab3c24aa965069f1ca7d4ea",
+   "hub/shared/a11y-landmarks.js": "293c9ad23a84810b4831da3cc2834899c75af9e8",
+   "multiplicative-ma/index.html": "bfdc4aed70d818f55674db13d256e023436494df",
+   "multiplicative-nma/index.html": "46a670ff296e5a5038f9bf9dfca249ca60a9930b",
+   "shared/build-info.js": "ba55c2cace553c364f22ceb13b30c41fbda826e5",
+   "shared/forced-colors.css": "abbfcf01b6b7c4fd2e2f550d8b034a0b97c71466",
+   "shared/ma-core.js": "ac4d0ce6d106a5bdfaf88ced42b961f123a19488",
+   "shared/multiplicative-nma.js": "ad95bb9b35ecadf13124924d5d77f45df0ae80c4",
+   "shared/uwls.js": "6f831322497008974cd26087101e9f56c119cd0d"
+  }
+ }
+}
