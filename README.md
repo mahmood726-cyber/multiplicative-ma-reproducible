@@ -20,8 +20,9 @@ re-computation (`lm.wfit`, `uniroot`); these checks are labelled "[R re-computat
 
 Corpus (complete enumeration, `data/ledger.csv`): every metadat data frame with `yi`/`vi` (15 inputs, 2,390 rows, none dropped), their k = 2
 sub-inputs, display under "exponentiate" where |yi| <= 20, and 9 probes: **54 pairwise configurations**. All 13 netmeta datasets
-contain multi-arm studies: each full network is a multi-arm refusal probe (13), and the 12 connected two-arm subnetworks plus 4
-fitted probes are fitted with every treatment as reference (77 fits), with 3 further refusal probes: **93 network configurations**.
+contain multi-arm studies: each full network is a multi-arm refusal probe (13), and the 12 connected two-arm subnetworks plus 5
+fitted probes (17 networks) are fitted with every treatment as reference (77 fits), with 3 further refusal probes:
+**93 network configurations**.
 
 Tolerances: |app - R| / max(1, |R|) <= 1e-9 for closed-form quantities; 1e-6 for the iterative Paule–Mandel quantities and the
 network log-likelihood/AIC; I-squared compared on the 0–1 scale; counts, accepted rows, refusals, verdicts and displayed text
@@ -34,7 +35,7 @@ exact. Displayed numbers whose R value lies within 1e-6 of a rounding boundary a
 | Original (main 31e48df) | **5253/5419** |
 | Fixed (branch 134966b) | **5419/5419** |
 
-Largest normalised differences on the fixed page: UWLS 1.8 × 10⁻¹³ (t quantile), network common-effect quantities 1.5 × 10⁻¹³,
+Largest normalised differences on the fixed page: UWLS 1.8 × 10⁻¹³ (t quantile), network quantities 1.7 × 10⁻¹³ (t quantile; estimates and limits 1.5 × 10⁻¹³),
 fixed-effect Wald limits 8.2 × 10⁻¹⁰ (the page's normal-quantile approximation), PM quantities 1.3 × 10⁻¹² (limits 8.4 × 10⁻¹⁰).
 Per-quantity counts: `results/comparison-*.csv`; every failure: `results/failures-original.txt`.
 
