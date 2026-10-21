@@ -7,7 +7,7 @@
  "R/compare.R": "dadea9114fe4defc77749a8a45bb7a584931dfa5b9500e5a172a32800d55aeaf",
  "R/reference.R": "c709b605c5bed6a0727619305b90f8900a3bedaee1e9dafc2a70d79abb44c8a9",
  "R/versions.R": "ea5ed2eebf1db9cfd5df26a188b7b838e4ee4f305acac9db1a18a680d18ee647",
- "README.md": "e2f9b345f1ea49bca1c5a5a8ec64209d6717144fc5294aefe55b8069809806f8",
+ "README.md": "a89122ec9dce2bada44fd06b2055f4f1908517e1b0240d7c75436624f81a2a30",
  "analysis/make_inventory.py": "acb261de6b011d6d050f7d5a36c6c8ee6fc0f1b72b1f5369b9fe05be87b734d3",
  "analysis/verify_archive.py": "404c89f1cd85bc0ea4fe7a85cecde171d8cbc31140e34ad5c5a39513a77651ba",
  "app/app-sha256.json": "b709bd29a671360de6e026163be5d4a027b77783c5dfa28583a4f020da1f3e71",
@@ -43,7 +43,8 @@
  "results/comparison-original.csv": "1a26a0fb4a7a6798381ba2b9fdb3667041504c4f75d676e41a6e01fecebe2975",
  "results/failures-fixed.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
  "results/failures-original.txt": "b56a6d2c48e4ec66bb6fbd587bcb55036a8fc3ea415c6eb70b3851bfbddc68b4",
+ "results/fresh-validate-f48fa26.log": "6589e6a070369fb55a17d27451b580b7440268604d064decac498408f4cf5958",
  "results/reference.json": "91fd315032fc6fd4373eac2fe2bbb27167ab14c5d7cde0e77fbb8c504a667fdc",
- "results/summary.json": "1d8b4245d641952cce61495e61fb1393dc849d2e1492e52d14ec1818e956e28d",
+ "results/summary.json": "0aaedbccab3180a28d70a4857170d18db57e8d362b67c05a4aed46ccbc6df87b",
  "validate.R": "8442ac9996228fd5e1202f93b0f74bfedfbda32340f79b4b3e13128ff4b13e2e"
 }

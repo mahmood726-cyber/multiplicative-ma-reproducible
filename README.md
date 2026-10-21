@@ -79,6 +79,11 @@ An existing `.validate-work/` is refused. The last line is
 5419/5419 checks pass (fixed page, allmeta branch f1000/p29-multiplicative-ma at 134966b; 4 boundary-skipped display cells not counted)
 ```
 
+Fresh validation: `Rscript validate.R` on a `git archive` copy of archive commit f48fa26 (R 4.6.0, the pinned versions, Node
+v24.22.0; 531.5 s) printed original 5253/5419 (matches expected), fixed 5419/5419, and all three planted defects detected;
+`verify_archive.py` printed ARCHIVE PASS (`results/fresh-validate-f48fa26.log`; library paths replaced by tokens).
+The same machine was used for the archive build; a second-machine run has not been done.
+
 ## Limits
 - Pages were run in Node.js (VM, minimal simulated document, the page's own scripts in document order and its own click
   handlers); no browser engine was used for the counts. Layout, accessibility and other browsers are untested here; figures were

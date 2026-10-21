@@ -1,0 +1,25 @@
+.libPaths():
+[1] "<R_LIBS_USER>"  "<R_HOME>/library"
+R version 4.6.0 (2026-04-24 ucrt) 
+       R  metafor  netmeta  metadat jsonlite 
+ "4.6.0"  "5.2.1"  "3.7.0"  "1.6.0"  "2.0.0" 
+Version check PASS
+Warning messages:
+1: package 'jsonlite' was built under R version 4.6.1 
+2: package 'metafor' was built under R version 4.6.1 
+3: package 'metadat' was built under R version 4.6.1 
+4: package 'numDeriv' was built under R version 4.6.1 
+5: package 'netmeta' was built under R version 4.6.1 
+6: package 'meta' was built under R version 4.6.1 
+7: package 'metabook' was built under R version 4.6.1 
+Input SHA-256 checks PASS: 47 files
+CORPUS: pairwise configs=54 network configs=93 (fit 77, refusal 16)
+Corpus rebuilt from metadat/netmeta: identical to data/corpus.json and data/ledger.csv
+REFERENCE: pairwise configs=54 (fits=52) nma configs=93 (fits=77)
+Fresh R reference matches results/reference.json within 1e-12
+Node re-capture (v24.22.0) of both page snapshots: identical to the archived captures
+Original page (allmeta main 31e48df, expected failures D1-D3): 5253/5419 checks pass - matches expected/paper_values.json
+Tolerance floor (informative, expected to pass): UWLS SE 0.0422 x (1 + 1e-8) = 4.2e-10 absolute, below 1e-9 x max(1, |R|): 5419/5419
+Planted defects: P1 (one app UWLS Q x (1 + 1e-8)) gate FAILS: 5418/5419; P2 (one network configuration dropped) gate FAILS: 5384/5385; P3 (reference SE x (1 + 1e-8)) REFUSED: /pairwise/metadat::dat.assink2016/uwls/se: 0.042223635885431689 vs 0.042223635463195339; SHA-256 mismatch: results/reference.json
+Runtime: 531.5 seconds
+5419/5419 checks pass (fixed page, allmeta branch f1000/p29-multiplicative-ma at 134966b; 4 boundary-skipped display cells not counted)

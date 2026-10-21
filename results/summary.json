@@ -8,5 +8,10 @@
     "passed": 5419,
     "total": 5419,
     "skipped": 4
+  },
+  "plants": {
+    "P1": "5418/5419",
+    "P2": "5384/5385",
+    "P3": "/pairwise/metadat::dat.assink2016/uwls/se: 0.042223635885431689 vs 0.042223635463195339"
   }
 }
