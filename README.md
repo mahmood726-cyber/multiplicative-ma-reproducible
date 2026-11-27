@@ -4,7 +4,7 @@ Validated pages: the allmeta apps `multiplicative-ma` (pairwise unrestricted wei
 (two-arm network version), as published on allmeta main at commit `31e48df21ba12b1d69618417387714e5d897811b` (`app/original`) and
 with the corrections of branch `f1000/p29-multiplicative-ma` at commit `134966bbe1bf03cb255612b9838039ed92a6f571` (`app/fixed`).
 Upstream repository: https://github.com/mahmood726-cyber/allmeta. At archive build time the branch was not merged.
-Release: the next allmeta release (pending), <ALLMETA_RELEASE>; DOI <ALLMETA_RELEASE_DOI>.
+Release: allmeta v1.10.0, https://github.com/mahmood726-cyber/allmeta/releases/tag/v1.10.0; DOI 10.5281/zenodo.24515927.
 
 ## What is validated
 

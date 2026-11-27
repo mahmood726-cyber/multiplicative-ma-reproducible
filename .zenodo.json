@@ -8,6 +8,6 @@
   "keywords": ["meta-analysis", "unrestricted weighted least squares", "multiplicative heterogeneity", "network meta-analysis", "metafor", "netmeta", "software validation"],
   "related_identifiers": [
     {"relation": "isDerivedFrom", "identifier": "https://github.com/mahmood726-cyber/allmeta", "scheme": "url"},
-    {"relation": "isDerivedFrom", "identifier": "<ALLMETA_RELEASE_DOI>", "scheme": "doi", "resource_type": "software", "notes": "allmeta release <ALLMETA_RELEASE>"}
+    {"relation": "isDerivedFrom", "identifier": "10.5281/zenodo.24515927", "scheme": "doi", "resource_type": "software", "notes": "allmeta release v1.10.0"}
   ]
 }

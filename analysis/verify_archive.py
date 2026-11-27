@@ -89,7 +89,9 @@ group('expected counts', probs)
 probs = []
 cff = (ROOT / 'CITATION.cff').read_text(encoding='utf-8')
 zen = load('.zenodo.json')
-for tok in ('<ALLMETA_RELEASE>', '<ALLMETA_RELEASE_DOI>'):
+if '<ALLMETA' in cff or '<ALLMETA' in json.dumps(zen):
+    probs.append('unfilled <ALLMETA placeholder in CITATION.cff or .zenodo.json')
+for tok in ('v1.10.0', '10.5281/zenodo.24515927'):
     if tok not in cff:
         probs.append(f'CITATION.cff lacks {tok}')
     if tok not in json.dumps(zen):
